@@ -1,0 +1,14 @@
+{
+  "name": "ai-assistant",
+  "version": "1.0.0",
+  "description": "Multi-feature AI assistant: chat, study, voice, search, weather, translation, coding, tasks, image analysis, calculator",
+  "type": "module",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mathjs": "^13.0.0"
+  }
+}
